@@ -8,4 +8,4 @@ Extra features in addition to v2:
 1.) Pinheader for RC-servos (D9 PWM signal parallel to existing LED)
 2.) Solder pads for VIN, 5V and GND
 
-Project contains Gerber files, BOM and CPL for assembly at JLCPCB
+Project contains Gerber files (ZIP archive), BOM and CPL for assembly at JLCPCB
